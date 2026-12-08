@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXUS | Futuro Digital</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #080812;
+    color: white;
+    overflow-x: hidden;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 10%;
+    border-bottom: 1px solid #25253a;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #8b5cf6;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background:
+    radial-gradient(ellipse at center, #31205c 0%, #080812 65%);
+}
+
+.tag {
+    color: #c4b5fd;
+    border: 1px solid #8b5cf6;
+    padding: 10px 20px;
+    border-radius: 30px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(40px, 8vw, 75px);
+    max-width: 850px;
+    margin-bottom: 20px;
+}
+
+h1 span {
+    color: #a78bfa;
+}
+
+.hero p {
+    color: #aaa;
+    font-size: 18px;
+    max-width: 550px;
+    line-height: 1.6;
+}
+
+.btn {
+    margin-top: 35px;
+    background: linear-gradient(90deg, #7c3aed, #2563eb);
+    padding: 16px 35px;
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+    box-shadow: 0 0 25px #7c3aed66;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 40px #8b5cf6;
+}
+
+section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #141426;
+    border: 1px solid #292943;
+    border-radius: 15px;
+    padding: 35px;
+    width: 260px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #8b5cf6;
+    box-shadow: 0 10px 35px #8b5cf633;
+}
+
+.card h3 {
+    color: #a78bfa;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #aaa;
+    line-height: 1.5;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #777;
+    border-top: 1px solid #25253a;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NEXUS.</div>
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+    </nav>
+</header>
+
+<div class="hero" id="inicio">
+    <div class="tag">✦ O FUTURO COMEÇA AQUI</div>
+
+    <h1>Explore um novo mundo de <span>possibilidades.</span></h1>
+
+    <p>
+        Tecnologia, criatividade e inovação reunidas
+        em um só lugar. Bem-vindo ao universo NEXUS.
+    </p>
+
+    <a href="#sobre" class="btn">Explorar agora →</a>
+</div>
+
+<section id="sobre">
+    <h2>Sobre o NEXUS</h2>
+    <p style="color:#aaa">
+        Um projeto criado para representar o futuro da tecnologia.
+    </p>
+</section>
+
+<section id="servicos">
+    <h2>O que oferecemos?</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>⚡ Velocidade</h3>
+            <p>Experiências rápidas e modernas para todos.</p>
+        </div>
+
+        <div class="card">
+            <h3>🚀 Inovação</h3>
+            <p>Ideias novas para transformar o futuro.</p>
+        </div>
+
+        <div class="card">
+            <h3>💎 Design</h3>
+            <p>Visual bonito, elegante e tecnológico.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 NEXUS. Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
